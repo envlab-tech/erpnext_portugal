@@ -1,0 +1,254 @@
+[
+ {
+  "applicable_standard": "Artigo 16.º, n.º 6, alíneas a) a d) do CIVA",
+  "code": "M01",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Artigo 16.º, n.º 6 do CIVA",
+  "modified": "2025-07-15 22:16:37.295786",
+  "name": "M01"
+ },
+ {
+  "applicable_standard": "Artigo 6.º do Decreto -Lei n.º 198/90, de 19 de junho",
+  "code": "M02",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Artigo 6.º do Decreto-Lei n.º 198/90, de 19 de junho",
+  "modified": "2025-07-15 22:16:37.307354",
+  "name": "M02"
+ },
+ {
+  "applicable_standard": "Artigo 13.º do CIVA",
+  "code": "M04",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Isento artigo 13.º do CIVA",
+  "modified": "2025-07-15 22:16:37.316760",
+  "name": "M04"
+ },
+ {
+  "applicable_standard": "Artigo 14.º do CIVA",
+  "code": "M05",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Isento artigo 14.º do CIVA",
+  "modified": "2025-07-15 22:16:37.327860",
+  "name": "M05"
+ },
+ {
+  "applicable_standard": "Artigo 15.º do CIVA",
+  "code": "M06",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Isento artigo 15.º do CIVA",
+  "modified": "2025-07-15 22:16:37.338108",
+  "name": "M06"
+ },
+ {
+  "applicable_standard": "Artigo 62.º alínea b) do CIVA",
+  "code": "M09",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "IVA - não confere direito a dedução",
+  "modified": "2025-07-15 22:16:37.358597",
+  "name": "M09"
+ },
+ {
+  "applicable_standard": "Artigo 57.º do CIVA",
+  "code": "M10",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "IVA – regime de isenção",
+  "modified": "2025-07-15 22:16:37.368533",
+  "name": "M10"
+ },
+ {
+  "applicable_standard": "Decreto-Lei n.º 346/85, de 23 de agosto",
+  "code": "M11",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Regime particular do tabaco",
+  "modified": "2025-07-15 22:16:37.379096",
+  "name": "M11"
+ },
+ {
+  "applicable_standard": "Decreto-Lei n.º 221/85, de 3 de julho",
+  "code": "M12",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Regime da margem de lucro – Agências de viagens",
+  "modified": "2025-07-15 22:16:37.387411",
+  "name": "M12"
+ },
+ {
+  "applicable_standard": "Decreto-Lei n.º 199/96, de 18 de outubro",
+  "code": "M13",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Regime da margem de lucro – Bens em segunda mão",
+  "modified": "2025-07-15 22:16:37.396395",
+  "name": "M13"
+ },
+ {
+  "applicable_standard": "Decreto-Lei n.º 199/96, de 18 de outubro",
+  "code": "M14",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Regime da margem de lucro – Objetos de arte",
+  "modified": "2025-07-15 22:16:37.406704",
+  "name": "M14"
+ },
+ {
+  "applicable_standard": "Decreto-Lei n.º 199/96, de 18 de outubro",
+  "code": "M15",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Regime da margem de lucro – Objetos de coleção e antiguidades",
+  "modified": "2025-07-15 22:16:37.416847",
+  "name": "M15"
+ },
+ {
+  "applicable_standard": "Artigo 14.º do RITI",
+  "code": "M16",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Isento artigo 14.º do RITI",
+  "modified": "2025-07-15 22:16:37.427764",
+  "name": "M16"
+ },
+ {
+  "applicable_standard": "Isenções temporárias determinadas em diploma próprio",
+  "code": "M19",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Outras isenções",
+  "modified": "2025-07-15 22:16:37.436462",
+  "name": "M19"
+ },
+ {
+  "applicable_standard": "Artigo 59.º-D n.º 2 do CIVA",
+  "code": "M20",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "IVA – regime forfetário",
+  "modified": "2025-07-15 22:16:37.444893",
+  "name": "M20"
+ },
+ {
+  "applicable_standard": "Artigo 72.º n.º 4 do CIVA",
+  "code": "M21",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "IVA – não confere direito a dedução (ou expressão similar)",
+  "modified": "2025-07-15 22:16:37.455343",
+  "name": "M21"
+ },
+ {
+  "applicable_standard": "Artigo 38.º n.º 1 alínea a) do CIVA",
+  "code": "M25",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Mercadorias à consignação",
+  "modified": "2025-07-15 22:16:37.466754",
+  "name": "M25"
+ },
+ {
+  "applicable_standard": "Lei n.º 17/2023, de 14 de abril",
+  "code": "M26",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Isenção de IVA com direito à dedução no cabaz alimentar",
+  "modified": "2025-07-15 22:16:37.477145",
+  "name": "M26"
+ },
+ {
+  "applicable_standard": "Artigo 2.º n.º 1 alínea i) do CIVA",
+  "code": "M30",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "IVA - autoliquidação",
+  "modified": "2025-07-15 22:16:37.489115",
+  "name": "M30"
+ },
+ {
+  "applicable_standard": "Artigo 2.º n.º 1 alínea j) do CIVA",
+  "code": "M31",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "IVA - autoliquidação",
+  "modified": "2025-07-15 22:16:37.501174",
+  "name": "M31"
+ },
+ {
+  "applicable_standard": "Artigo 2.º n.º 1 alínea l) do CIVA",
+  "code": "M32",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "IVA - autoliquidação",
+  "modified": "2025-07-15 22:16:37.510810",
+  "name": "M32"
+ },
+ {
+  "applicable_standard": "Artigo 2.º n.º 1 alínea m) do CIVA",
+  "code": "M33",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "IVA - autoliquidação",
+  "modified": "2025-07-15 22:16:37.521436",
+  "name": "M33"
+ },
+ {
+  "applicable_standard": "Artigo 6.º n.º 6 do CIVA, a contrário",
+  "code": "M34",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "IVA - autoliquidação",
+  "modified": "2025-07-15 22:16:37.531141",
+  "name": "M34"
+ },
+ {
+  "applicable_standard": "Artigo 8.º do RITI",
+  "code": "M40",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "IVA - autoliquidação",
+  "modified": "2025-07-15 22:16:37.539758",
+  "name": "M40"
+ },
+ {
+  "applicable_standard": "Decreto-Lei n.º 21/2007, de 29 de janeiro",
+  "code": "M41",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "IVA - autoliquidação",
+  "modified": "2025-07-15 22:16:37.549070",
+  "name": "M41"
+ },
+ {
+  "applicable_standard": "Decreto-Lei n.º 362/99, de 16 de setembro",
+  "code": "M42",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "IVA - autoliquidação",
+  "modified": "2025-07-15 22:16:37.555325",
+  "name": "M42"
+ },
+ {
+  "applicable_standard": "Outras situações de não liquidação do imposto (Exemplos: artigo 2.º, n.º 2 ; artigo 3.º, n.ºs 4, 6 e 7; artigo 4.º, n.º 5, todos do CIVA)",
+  "code": "M99",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Não sujeito ou não tributado",
+  "modified": "2025-07-15 22:16:37.561208",
+  "name": "M99"
+ },
+ {
+  "applicable_standard": "Artigo 9.º do CIVA",
+  "code": "M07",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Exemption",
+  "invoice_mention": "Isento artigo 9.º do CIVA",
+  "modified": "2025-07-15 22:16:37.348303",
+  "name": "M07"
+ }
+]

@@ -1,0 +1,193 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{document_type} {series_code}",
+ "creation": "2025-06-23 18:07:24.182380",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "series_data_section",
+  "series_code",
+  "series_type",
+  "document_class",
+  "document_type",
+  "initial_sequence_number",
+  "planned_start_date",
+  "processing_method",
+  "at_data_section",
+  "last_document_sequence",
+  "at_validation_code",
+  "at_registration_date",
+  "at_status",
+  "at_status_reason",
+  "at_justification",
+  "at_status_date",
+  "at_responsible_nif",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "series_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Series Code",
+   "length": 35,
+   "reqd": 1
+  },
+  {
+   "fieldname": "series_data_section",
+   "fieldtype": "Section Break",
+   "label": "Series Data"
+  },
+  {
+   "fieldname": "at_data_section",
+   "fieldtype": "Section Break",
+   "label": "AT Data"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "last_document_sequence",
+   "fieldtype": "Int",
+   "label": "Last Document Sequence",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "at_validation_code",
+   "fieldtype": "Data",
+   "label": "Validation Code",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "at_registration_date",
+   "fieldtype": "Date",
+   "label": "Registration Date",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "at_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "A\nN\nF",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "at_status_reason",
+   "fieldtype": "Select",
+   "label": "Status Reason",
+   "length": 2,
+   "options": "ER",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "at_justification",
+   "fieldtype": "Small Text",
+   "label": "Justification",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "at_status_date",
+   "fieldtype": "Date",
+   "label": "Status Date",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "at_responsible_nif",
+   "fieldtype": "Data",
+   "label": "Responsible NIF",
+   "length": 9,
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "AT Serie",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "series_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Series Type",
+   "length": 1,
+   "options": "N\nF\nR",
+   "reqd": 1
+  },
+  {
+   "fieldname": "document_class",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Document Class",
+   "length": 2,
+   "options": "SI\nMG\nWD\nPY",
+   "reqd": 1
+  },
+  {
+   "fieldname": "document_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Document Type",
+   "options": "FT\nFS\nFR\nND\nNC\nGR\nGT\nGA\nGC\nGD\nCM\nCC\nFC\nFO\nNE\nOU\nOR\nPF\nRP\nRE\nCS\nLD\nRA\nRC\nRG",
+   "reqd": 1
+  },
+  {
+   "fieldname": "planned_start_date",
+   "fieldtype": "Date",
+   "label": "Planned Start Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "processing_method",
+   "fieldtype": "Select",
+   "label": "Processing Method",
+   "options": "PI\nPF\nOM",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "initial_sequence_number",
+   "fieldtype": "Int",
+   "label": "Initial Sequence Number",
+   "non_negative": 1,
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-10-30 15:00:37.751574",
+ "modified_by": "Administrator",
+ "module": "ERPNext Portugal",
+ "name": "AT Serie",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "code": "RED",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Code",
+  "modified": "2025-11-21 13:20:49.504676",
+  "name": "RED",
+  "title": "RED"
+ },
+ {
+  "code": "INT",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Code",
+  "modified": "2025-11-21 13:21:03.834931",
+  "name": "INT",
+  "title": "INT"
+ },
+ {
+  "code": "ISE",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Code",
+  "modified": "2025-11-21 13:21:35.690373",
+  "name": "ISE",
+  "title": "ISE"
+ },
+ {
+  "code": "OUT",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Code",
+  "modified": "2025-11-21 13:21:46.756085",
+  "name": "OUT",
+  "title": "OUT"
+ },
+ {
+  "code": "NS",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Code",
+  "modified": "2025-11-21 13:21:57.086181",
+  "name": "NS",
+  "title": "NS"
+ },
+ {
+  "code": "NOR",
+  "docstatus": 0,
+  "doctype": "Portugal Tax Code",
+  "modified": "2025-11-21 13:21:17.380487",
+  "name": "NOR",
+  "title": "NOR"
+ }
+]
